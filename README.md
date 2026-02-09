@@ -1,4 +1,4 @@
-# 😴 Drowsiness Detection System
+# 😴 Rowsy
 
 A lightweight, rule-based drowsiness detection system for late-night study sessions. Uses your laptop webcam to detect eye closure and alert you when you're getting sleepy.
 
