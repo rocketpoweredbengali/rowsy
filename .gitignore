@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# MediaPipe model (downloaded at runtime)
+face_landmarker.task
+
+# Generated audio file
+alarm.wav
+
+# Session logs (optional - remove this line if you want to track logs)
+session_logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store

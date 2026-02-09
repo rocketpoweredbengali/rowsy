@@ -1,0 +1,19 @@
+# Drowsiness Detection System - Dependencies
+# ============================================
+# Install with: pip install -r requirements.txt
+
+# Computer Vision
+opencv-python>=4.8.0
+
+# Face Mesh and Landmark Detection (includes sounddevice for audio)
+mediapipe>=0.10.0
+
+# Distance calculations for EAR
+scipy>=1.10.0
+
+# NumPy (usually installed with the above, but included for safety)
+numpy>=1.24.0
+
+# Note: sounddevice is automatically installed with mediapipe
+# If audio doesn't work, you can manually install it:
+# pip install sounddevice
